@@ -1,6 +1,6 @@
 {
-  "version": "0.4.1",
-  "versionCode": 8,
-  "sha256": "053e00d9d7072e97360b6e45b285d657bad2ee5eaa4fe059076c519c955d4278",
-  "notes": "A new blue look, and the Bal Family Cookbook name."
+  "version": "0.5.0",
+  "versionCode": 9,
+  "sha256": "49274f355eff7922076a199801626a2b1c2ea2a7b67d763fb1402e9fd1f0f589",
+  "notes": "Keeps your recipes matched between your devices, once you add a sharing key in Settings."
 }
